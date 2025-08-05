@@ -1,0 +1,10 @@
+node_modules
+.DS_Store
+.env
+package.json
+package-lock.json
+frontend/package.json
+frontend/package-lock.json
+frontend/node_modules
+frontend/build
+frontend/README.md
